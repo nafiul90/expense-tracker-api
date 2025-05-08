@@ -7,10 +7,10 @@ const siteConfig = require("./routers/siteConfig");
 const staticPage = require("./routers/staticPage");
 const contactMessage = require("./routers/contactMessage");
 const banner = require("./routers/banner");
-const teamMember = require("./routers/team-member");
 const whyChooseUs = require("./routers/whyChooseUs");
 const services = require("./routers/services");
 const pricing = require("./routers/pricing");
+const instructors = require("./routers/instructors");
 
 //IMPORT MODULES AREA
 
@@ -26,10 +26,10 @@ module.exports = (app) => {
 	banner(app);
 	sitemap(app);
 	contactMessage(app);
-	teamMember(app);
 	whyChooseUs(app);
 	services(app);
 	pricing(app);
+	instructors(app);
 
 	//INCLUDE ROUTES AREA
 

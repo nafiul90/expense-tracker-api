@@ -4,12 +4,12 @@ const Schema = mongoose.Schema;
 
 const contactMessageSchema = new Schema(
 	{
+		fullName: String,
 		email: String,
 		phoneNo: String,
 		address: String,
-		city: String,
+		subject: String,
 		message: String,
-		fullName: String,
 	},
 	{
 		timestamps: true,
