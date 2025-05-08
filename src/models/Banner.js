@@ -4,19 +4,10 @@ const Schema = mongoose.Schema;
 
 const BannerSchema = new Schema(
 	{
-		image: {
-			type: String,
-			required: "Image uri is missing",
-		},
-		title: {
-			type: String,
-		},
-		caption: {
-			type: String,
-		},
-		description: {
-			type: String,
-		},
+		image: String,
+		title: String,
+		caption: String,
+		description: String,
 		serial: {
 			type: Number,
 			default: 999,
