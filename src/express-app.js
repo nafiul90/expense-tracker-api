@@ -12,6 +12,8 @@ const services = require("./routers/services");
 const pricing = require("./routers/pricing");
 const instructors = require("./routers/instructors");
 
+const about = require("./routers/about");
+
 //IMPORT MODULES AREA
 
 module.exports = (app) => {
@@ -30,6 +32,7 @@ module.exports = (app) => {
 	services(app);
 	pricing(app);
 	instructors(app);
+	about(app);
 
 	//INCLUDE ROUTES AREA
 

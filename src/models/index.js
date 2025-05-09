@@ -1,4 +1,5 @@
 module.exports = {
+    AboutModel: require("./About"),
 	InstructorsModel: require("./Instructors"),
 	PricingModel: require("./Pricing"),
 	ServicesModel: require("./Services"),

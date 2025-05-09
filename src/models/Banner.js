@@ -18,18 +18,18 @@ const BannerSchema = new Schema(
 		},
 		buttonText: {
 			type: String,
-			required: function () {
-				if (this.isButton) return "Text of the button is required";
-				return this.isButton;
-			},
+			// required: function () {
+			// 	if (this.isButton) return "Text of the button is required";
+			// 	return this.isButton;
+			// },
 		},
 		buttonLink: {
 			type: String,
-			required: function () {
-				if (this.isButton)
-					return "Uri of the banner's button is required";
-				return this.isButton;
-			},
+			// required: function () {
+			// 	if (this.isButton)
+			// 		return "Uri of the banner's button is required";
+			// 	return this.isButton;
+			// },
 		},
 		createdBy: {
 			type: mongoose.Schema.Types.ObjectId,

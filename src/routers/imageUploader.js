@@ -103,7 +103,7 @@ const fileUpload = (req, res, fileName) => {
 			return res.send(err);
 		}
 
-		return res.status(200).send(req.file.path);
+		return res.status(200).send({ url: req.file.path });
 	});
 };
 
@@ -126,7 +126,7 @@ const videoUpload = (req, res, fileName) => {
 			return res.send(err);
 		}
 
-		return res.status(200).send(req.file.path);
+		return res.status(200).send({ url: req.file.path });
 	});
 };
 
