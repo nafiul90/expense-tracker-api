@@ -22,6 +22,8 @@ const SiteConfigSchema = new Schema(
 		youtubeLink: String,
 		xLink: String,
 		linkedinLink: String,
+		playStoreLink: String,
+		appStoreLink: String,
 		others: Object,
 		createdBy: {
 			type: mongoose.Schema.Types.ObjectId,
