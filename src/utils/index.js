@@ -125,9 +125,9 @@ exports.createInitialUser = async (userRepo) => {
 		//     {}
 		//   );
 		await userService.createUser({
-			email: "admin@huril-studio.com",
-			password: "huril-studio@2025",
-			fullName: "Admin",
+			email: "nafiul@urelaa.com",
+			password: "Urelaa@2025",
+			fullName: "Nafiul Islam",
 			// chatId:response.user._id.toString(),
 			phone: "01966362744",
 			// country:"",
@@ -136,7 +136,7 @@ exports.createInitialUser = async (userRepo) => {
 		});
 		console.log(
 			"New user Created --> ",
-			`Email:admin@huril-studio.com, password: huril-studio@2025`
+			`Email: nafiul@urelaa.com, password: Urelaa@2025`
 		);
 	} else {
 		console.log("Database ready to go.");

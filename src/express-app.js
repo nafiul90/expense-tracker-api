@@ -14,7 +14,24 @@ const instructors = require("./routers/instructors");
 
 const about = require("./routers/about");
 
+const group = require("./routers/group");
+
+const income = require("./routers/income");
+
+
+const expense = require("./routers/expense");
+
+const incomeHead = require("./routers/incomeHead");
+
+const expenseHead = require("./routers/expenseHead");
+
 //IMPORT MODULES AREA
+
+
+
+
+
+
 
 module.exports = (app) => {
 	app.use(express.json());
@@ -34,7 +51,24 @@ module.exports = (app) => {
 	instructors(app);
 	about(app);
 
-	//INCLUDE ROUTES AREA
+	    group(app);
+
+    income(app);
+
+
+    expense(app);
+
+    incomeHead(app);
+
+    expenseHead(app);
+
+//INCLUDE ROUTES AREA
+
+
+
+
+
+
 
 	app.get("/", (req, res) => res.status(200).send("Welcome to yoga api."));
 	// error handling

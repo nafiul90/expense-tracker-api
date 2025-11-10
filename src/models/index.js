@@ -1,4 +1,9 @@
 module.exports = {
+    ExpenseHeadModel: require("./ExpenseHead"),
+    IncomeHeadModel: require("./IncomeHead"),
+    ExpenseModel: require("./Expense"),
+    IncomeModel: require("./Income"),
+    GroupModel: require("./Group"),
     AboutModel: require("./About"),
 	InstructorsModel: require("./Instructors"),
 	PricingModel: require("./Pricing"),
@@ -8,5 +13,4 @@ module.exports = {
 	StaticPageModel: require("./StaticPage"),
 	SiteConfigModel: require("./SiteConfig"),
 	ContactMessageModel: require("./ContactMessage"),
-	BannerModel: require("./Banner"),
-};
+	BannerModel: require("./Banner")};
